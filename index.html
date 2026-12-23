@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alexey Babich builds websites</title>
+  <meta name="description" content="Web designer and Webflow developer. I design in Figma and build in Webflow. Native features first, custom code only where it’s needed.">
+  <link rel="canonical" href="https://alexeybabich.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://alexeybabich.com/">
+  <meta property="og:title" content="Alexey Babich builds websites">
+  <meta property="og:description" content="I design in Figma and build in Webflow. Native features first, custom code only where it’s needed.">
+  <meta property="og:image" content="https://alexeybabich.com/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alexey Babich logo: a white cursor arrow on dark grey">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#131413">
+  <link rel="icon" type="image/png" href="assets/favicon-light.png" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/png" href="assets/favicon-dark.png" media="(prefers-color-scheme: dark)">
+  <link rel="apple-touch-icon" href="assets/touch-icon.png">
+
+  <!-- Apply the saved theme before the first paint. Dark is the default. -->
+  <script>
+    (function () {
+      var choice = 'dark';
+      try { choice = localStorage.getItem('theme') || 'dark'; } catch (e) {}
+      var light = choice === 'light' ||
+        (choice === 'system' && matchMedia('(prefers-color-scheme: light)').matches);
+      document.documentElement.dataset.theme = light ? 'light' : 'dark';
+    })();
+  </script>
+
+  <link rel="preload" href="assets/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <svg class="mark" viewBox="0 0 163 200" role="img" aria-label="Alexey Babich">
+      <path fill="currentColor" fill-rule="evenodd" d="M0 5.82425C0 1.03377 5.46924 -1.70114 9.30162 1.17315L159.982 114.184C164.177 117.331 162.39 123.986 157.183 124.607L72.4571 134.715C71.1165 134.875 69.8729 135.497 68.9406 136.473L10.0178 198.189C6.39637 201.982 0 199.419 0 194.175V5.82425ZM38.5252 67.3724C37.2478 66.4146 35.4249 67.3264 35.4249 68.9231V118.127C35.4249 119.567 36.9408 120.505 38.2291 119.861L77.5924 100.179C78.8808 99.5346 79.0408 97.7592 77.8884 96.8949L38.5252 67.3724Z"/>
+    </svg>
+
+    <div class="theme" hidden>
+      <button class="theme-toggle" type="button" aria-expanded="false" aria-controls="theme-menu" aria-label="Theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M12 2a10 10 0 0 1 0 20z" fill="currentColor"/>
+        </svg>
+      </button>
+      <div class="theme-menu" id="theme-menu" role="group" aria-label="Theme" hidden>
+        <button type="button" data-choice="dark">Dark</button>
+        <button type="button" data-choice="light">Light</button>
+        <button type="button" data-choice="system">System</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1><span>Alexey <span>Babich</span></span> <span>builds <span>websites<i class="caret" aria-hidden="true"></i></span></span></h1>
+    <div class="lead">
+      <p>I design in Figma and build in Webflow. Native features first, custom code only where it’s needed.</p>
+      <a class="button" href="https://www.upwork.com/freelancers/alexeybabich">Get in touch on Upwork</a>
+    </div>
+  </main>
+
+  <footer>
+    <a href="https://github.com/alexeybabich" rel="me">GitHub</a>
+  </footer>
+
+  <script src="theme.js" defer></script>
+</body>
+</html>
