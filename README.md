@@ -23,6 +23,7 @@ index.html     the page and the theme script that runs before paint
 styles.css     colours, layout, both themes
 theme.js       the theme switch
 assets/        font, icons, link preview image
+CNAME          the domain for GitHub Pages; change or delete it in your copy
 ```
 
 ## Use it for your own page
